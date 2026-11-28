@@ -1,0 +1,213 @@
+{
+ "_about": "How each creature looks, as shapes (theme/creatures.lua draws them; tools/shape_tool.py edits them). Sizes and positions are in units of the creature's size: a number n means n x size, a pair [n, p] means n x size + p pixels. x is forward (where it's heading), y is to its right. Parts draw in order, first at the back.",
+ "gloop": {
+  "parts": [
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 2], "fill": "white" },
+   { "name": "drip halo", "kind": "circle", "x": [-1, 1], "y": 0, "r": [0.55, 2], "fill": "white" },
+   { "name": "drip", "kind": "circle", "x": [-1, 1], "y": 0, "r": 0.55, "fill": "black" },
+   { "name": "body", "kind": "circle", "x": 0, "y": 0, "r": 1, "fill": "black" },
+   { "name": "eye", "kind": "eye", "x": [0, 1.5], "y": 0, "r": 0.55, "look": "plain" }
+  ]
+ },
+ "gleep": {
+  "parts": [
+   { "name": "streak halo top", "kind": "line", "x1": [-1, -1], "y1": -0.45, "x2": [-2.3, 0], "y2": -0.45, "w": 5, "fill": "white" },
+   { "name": "streak halo bottom", "kind": "line", "x1": [-1, -1], "y1": 0.45, "x2": [-2.3, 0], "y2": 0.45, "w": 5, "fill": "white" },
+   { "name": "streak top", "kind": "line", "x1": [-1, -1], "y1": -0.45, "x2": [-2.2, 0], "y2": -0.45, "w": 2, "fill": "black" },
+   { "name": "streak bottom", "kind": "line", "x1": [-1, -1], "y1": 0.45, "x2": [-2.2, 0], "y2": 0.45, "w": 2, "fill": "black" },
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 2], "fill": "white" },
+   { "name": "body", "kind": "circle", "x": 0, "y": 0, "r": 1, "fill": "black" },
+   { "name": "stripes", "kind": "circle", "x": 0, "y": 0, "r": [1, -1], "fill": "white", "dither": 0.5 },
+   { "name": "eye", "kind": "eye", "x": [0, 1.5], "y": 0, "r": 0.55, "look": "wide", "outlined": true }
+  ]
+ },
+ "glank": {
+  "scale": 1.15,
+  "parts": [
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 3], "fill": "white" },
+   { "name": "drip halo", "kind": "circle", "x": [-1, 1], "y": 0, "r": [0.55, 2], "fill": "white" },
+   { "name": "drip", "kind": "circle", "x": [-1, 1], "y": 0, "r": 0.55, "fill": "black" },
+   { "name": "body", "kind": "circle", "x": 0, "y": 0, "r": 1, "fill": "black" },
+   { "name": "armour", "kind": "ring", "x": 0, "y": 0, "r": [1, -3], "w": 2, "fill": "white" },
+   { "name": "eye", "kind": "eye", "x": [0, 1], "y": 0, "r": 0.5, "look": "frown" }
+  ]
+ },
+ "gloop2": {
+  "scale": 1.1,
+  "parts": [
+   { "name": "streak halo top", "kind": "line", "x1": [-1, -1], "y1": -0.45, "x2": [-2.3, 0], "y2": -0.45, "w": 5, "fill": "white" },
+   { "name": "streak halo bottom", "kind": "line", "x1": [-1, -1], "y1": 0.45, "x2": [-2.3, 0], "y2": 0.45, "w": 5, "fill": "white" },
+   { "name": "streak top", "kind": "line", "x1": [-1, -1], "y1": -0.45, "x2": [-2.2, 0], "y2": -0.45, "w": 2, "fill": "black" },
+   { "name": "streak bottom", "kind": "line", "x1": [-1, -1], "y1": 0.45, "x2": [-2.2, 0], "y2": 0.45, "w": 2, "fill": "black" },
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 3], "fill": "white" },
+   { "name": "body", "kind": "circle", "x": 0, "y": 0, "r": 1, "fill": "black" },
+   { "name": "armour", "kind": "ring", "x": 0, "y": 0, "r": [1, -3], "w": 2, "fill": "white" },
+   { "name": "eye", "kind": "eye", "x": [0, 1], "y": 0, "r": 0.5, "look": "wide" }
+  ]
+ },
+ "pod": {
+  "scale": 1.4,
+  "throb": { "px": 1, "every": 5 },
+  "parts": [
+   { "name": "left lobe halo", "kind": "circle", "x": 0, "y": -0.36, "r": [0.68, 2], "fill": "white" },
+   { "name": "right lobe halo", "kind": "circle", "x": 0, "y": 0.36, "r": [0.68, 2], "fill": "white" },
+   { "name": "left lobe", "kind": "circle", "x": 0, "y": -0.36, "r": 0.68, "fill": "black" },
+   { "name": "right lobe", "kind": "circle", "x": 0, "y": 0.36, "r": 0.68, "fill": "black" },
+   { "name": "left lobe inside", "kind": "circle", "x": 0, "y": -0.36, "r": [0.68, -2], "fill": "white" },
+   { "name": "right lobe inside", "kind": "circle", "x": 0, "y": 0.36, "r": [0.68, -2], "fill": "white" },
+   { "name": "left gloop", "kind": "circle", "x": 0, "y": -0.36, "r": 0.34, "fill": "black", "wiggle": { "px": -0.6, "every": 4 } },
+   { "name": "right gloop", "kind": "circle", "x": 0, "y": 0.36, "r": 0.34, "fill": "black", "wiggle": { "px": 0.6, "every": 4 } }
+  ]
+ },
+ "motherpod": {
+  "scale": 1.7,
+  "throb": { "px": 1, "every": 5 },
+  "parts": [
+   { "name": "left lobe halo", "kind": "circle", "x": 0, "y": -0.36, "r": [0.68, 2], "fill": "white" },
+   { "name": "right lobe halo", "kind": "circle", "x": 0, "y": 0.36, "r": [0.68, 2], "fill": "white" },
+   { "name": "left lobe", "kind": "circle", "x": 0, "y": -0.36, "r": 0.68, "fill": "black" },
+   { "name": "right lobe", "kind": "circle", "x": 0, "y": 0.36, "r": 0.68, "fill": "black" },
+   { "name": "left lobe inside", "kind": "circle", "x": 0, "y": -0.36, "r": [0.68, -3], "fill": "white" },
+   { "name": "right lobe inside", "kind": "circle", "x": 0, "y": 0.36, "r": [0.68, -3], "fill": "white" },
+   { "name": "left pod 1", "kind": "circle", "x": 0, "y": -0.55, "r": 0.17, "fill": "black", "wiggle": { "px": 0.5, "every": 4 } },
+   { "name": "left pod 2", "kind": "circle", "x": 0, "y": -0.17, "r": 0.17, "fill": "black", "wiggle": { "px": -0.5, "every": 4 } },
+   { "name": "right pod 1", "kind": "circle", "x": 0, "y": 0.17, "r": 0.17, "fill": "black", "wiggle": { "px": 0.5, "every": 4 } },
+   { "name": "right pod 2", "kind": "circle", "x": 0, "y": 0.55, "r": 0.17, "fill": "black", "wiggle": { "px": -0.5, "every": 4 } }
+  ]
+ },
+ "visor": {
+  "parts": [
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 2], "fill": "white" },
+   { "name": "hollow body", "kind": "ring", "x": 0, "y": 0, "r": [1, -1], "w": 3, "fill": "black", "when": "!exposed" },
+   { "name": "turning fill", "kind": "pie", "x": 0, "y": 0, "r": 1, "fill": "black", "when": "turning" },
+   { "name": "solid body", "kind": "circle", "x": 0, "y": 0, "r": 1, "fill": "black", "when": "exposed" },
+   { "name": "alarmed eye", "kind": "eye", "x": 0, "y": 0, "r": 0.55, "look": "wide", "back": true, "when": "exposed" },
+   { "name": "peeking eye", "kind": "eye", "x": 0.25, "y": 0, "r": 0.42, "look": "plain", "outlined": true, "when": "!exposed" },
+   { "name": "lid halo", "kind": "line", "x1": [1, 2], "y1": [-1, -1], "x2": [1, 2], "y2": [1, 1], "w": 10, "fill": "white", "round": true, "spin": true },
+   { "name": "lid", "kind": "line", "x1": [1, 2], "y1": [-1, -1], "x2": [1, 2], "y2": [1, 1], "w": 6, "fill": "black", "round": true, "spin": true }
+  ]
+ },
+ "popper": {
+  "parts": [
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 3], "fill": "white", "pulse": { "px": 1, "every": 6 } },
+   { "name": "bubble", "kind": "ring", "x": 0, "y": 0, "r": [1, 1], "w": 3, "fill": "black", "pulse": { "px": 1, "every": 6 } },
+   { "name": "armed swell", "kind": "ring", "x": 0, "y": 0, "r": [1, 4], "w": 3, "fill": "black", "when": "alert" },
+   { "name": "shine", "kind": "arc", "x": 0, "y": 0, "r": [1, -3], "w": 2, "from": 300, "to": 350, "fill": "black", "turn": false, "pulse": { "px": 1, "every": 6 } },
+   { "name": "eye", "kind": "eye", "x": 0, "y": [0, 1], "r": 0.5, "look": "nervous", "outlined": true, "turn": false, "when": "!alert" },
+   { "name": "armed eye", "kind": "eye", "x": 0, "y": [0, 1], "r": 0.5, "look": "wide", "outlined": true, "turn": false, "when": "alert" }
+  ]
+ },
+ "darter": {
+  "parts": [
+   { "name": "halo", "kind": "poly", "pts": [[[1.4, 4.2], 0], [-1.4, 1.4], [-1.4, -1.4]], "fill": "white" },
+   { "name": "arrowhead", "kind": "poly", "pts": [[[1, 3], 0], [-1, 1], [-1, -1]], "fill": "black" },
+   { "name": "eye", "kind": "eye", "x": [0, -1], "y": 0, "r": 0.4, "look": "squint" }
+  ]
+ },
+ "plug": {
+  "parts": [
+   { "name": "hair 1 halo", "kind": "line", "x1": -0.45, "y1": -0.55, "x2": -0.8, "y2": -0.75, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 1 halo", "kind": "line", "x1": -0.8, "y1": -0.75, "x2": -1.05, "y2": -0.5, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 1 halo", "kind": "line", "x1": -1.05, "y1": -0.5, "x2": -1.4, "y2": -0.7, "w": 6, "fill": "white", "round": true, "wiggle": { "px": 1, "every": 12 } },
+   { "name": "hair 2 halo", "kind": "line", "x1": -0.5, "y1": -0.15, "x2": -0.85, "y2": 0.05, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 2 halo", "kind": "line", "x1": -0.85, "y1": 0.05, "x2": -1.15, "y2": -0.2, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 2 halo", "kind": "line", "x1": -1.15, "y1": -0.2, "x2": -1.55, "y2": -0.05, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 3 halo", "kind": "line", "x1": -0.5, "y1": 0.2, "x2": -0.8, "y2": 0.45, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 3 halo", "kind": "line", "x1": -0.8, "y1": 0.45, "x2": -1.1, "y2": 0.25, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 3 halo", "kind": "line", "x1": -1.1, "y1": 0.25, "x2": -1.35, "y2": 0.5, "w": 6, "fill": "white", "round": true, "wiggle": { "px": 1, "every": 12 } },
+   { "name": "hair 4 halo", "kind": "line", "x1": -0.4, "y1": 0.65, "x2": -0.7, "y2": 0.95, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 4 halo", "kind": "line", "x1": -0.7, "y1": 0.95, "x2": -1, "y2": 0.8, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 4 halo", "kind": "line", "x1": -1, "y1": 0.8, "x2": -1.2, "y2": 1.05, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 5 halo", "kind": "line", "x1": -0.45, "y1": -0.3, "x2": -0.75, "y2": -0.35, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 5 halo", "kind": "line", "x1": -0.75, "y1": -0.35, "x2": -1, "y2": -0.05, "w": 6, "fill": "white", "round": true },
+   { "name": "hair 5 halo", "kind": "line", "x1": -1, "y1": -0.05, "x2": -1.25, "y2": 0.15, "w": 6, "fill": "white", "round": true },
+   { "name": "halo", "kind": "poly", "pts": [[[0.84, 3], [0, 0]], [[0.69, 2.6], [0.39, 1.5]], [[0.57, 1.8], [0.73, 2.4]], [[0.38, 1.1], [1.01, 2.8]], [[0.13, 0.3], [1.13, 3]], [[-0.2, -0.5], [1.23, 3]], [[-0.41, -1], [1.18, 2.8]], [[-0.48, -1.6], [0.78, 2.6]], [[-0.46, -2.4], [0.35, 1.8]], [[-0.51, -3], [0, 0]], [[-0.56, -2.4], [-0.43, -1.8]], [[-0.49, -1.6], [-0.81, -2.6]], [[-0.37, -1], [-1.07, -2.8]], [[-0.2, -0.5], [-1.24, -3]], [[0.13, 0.3], [-1.13, -3]], [[0.34, 1.1], [-0.9, -2.8]], [[0.59, 1.8], [-0.76, -2.4]], [[0.83, 2.6], [-0.47, -1.5]]], "fill": "white" },
+   { "name": "hair 1", "kind": "line", "x1": -0.45, "y1": -0.55, "x2": -0.8, "y2": -0.75, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 1", "kind": "line", "x1": -0.8, "y1": -0.75, "x2": -1.05, "y2": -0.5, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 1", "kind": "line", "x1": -1.05, "y1": -0.5, "x2": -1.4, "y2": -0.7, "w": 2, "fill": "black", "round": true, "wiggle": { "px": 1, "every": 12 } },
+   { "name": "hair 2", "kind": "line", "x1": -0.5, "y1": -0.15, "x2": -0.85, "y2": 0.05, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 2", "kind": "line", "x1": -0.85, "y1": 0.05, "x2": -1.15, "y2": -0.2, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 2", "kind": "line", "x1": -1.15, "y1": -0.2, "x2": -1.55, "y2": -0.05, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 3", "kind": "line", "x1": -0.5, "y1": 0.2, "x2": -0.8, "y2": 0.45, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 3", "kind": "line", "x1": -0.8, "y1": 0.45, "x2": -1.1, "y2": 0.25, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 3", "kind": "line", "x1": -1.1, "y1": 0.25, "x2": -1.35, "y2": 0.5, "w": 2, "fill": "black", "round": true, "wiggle": { "px": 1, "every": 12 } },
+   { "name": "hair 4", "kind": "line", "x1": -0.4, "y1": 0.65, "x2": -0.7, "y2": 0.95, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 4", "kind": "line", "x1": -0.7, "y1": 0.95, "x2": -1, "y2": 0.8, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 4", "kind": "line", "x1": -1, "y1": 0.8, "x2": -1.2, "y2": 1.05, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 5", "kind": "line", "x1": -0.45, "y1": -0.3, "x2": -0.75, "y2": -0.35, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 5", "kind": "line", "x1": -0.75, "y1": -0.35, "x2": -1, "y2": -0.05, "w": 2, "fill": "black", "round": true },
+   { "name": "hair 5", "kind": "line", "x1": -1, "y1": -0.05, "x2": -1.25, "y2": 0.15, "w": 2, "fill": "black", "round": true },
+   { "name": "clot", "kind": "poly", "pts": [[0.84, 0], [0.69, 0.39], [0.57, 0.73], [0.38, 1.01], [0.13, 1.13], [-0.2, 1.23], [-0.41, 1.18], [-0.48, 0.78], [-0.46, 0.35], [-0.51, 0], [-0.56, -0.43], [-0.49, -0.81], [-0.37, -1.07], [-0.2, -1.24], [0.13, -1.13], [0.34, -0.9], [0.59, -0.76], [0.83, -0.47]], "fill": "black" },
+   { "name": "eye", "kind": "eye", "x": 0.1, "y": 0, "r": 0.6, "look": "frown" }
+  ]
+ },
+ "peeper": {
+  "parts": [
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 2], "fill": "white" },
+   { "name": "body", "kind": "circle", "x": 0, "y": 0, "r": 1, "fill": "black" },
+   { "name": "peeking eye", "kind": "eye", "x": [0, 1.5], "y": 0, "r": 0.55, "look": "nervous", "when": "!alert" },
+   { "name": "left hand", "kind": "circle", "x": 0.45, "y": -0.38, "r": 0.45, "fill": "white", "when": "alert" },
+   { "name": "left hand rim", "kind": "ring", "x": 0.45, "y": -0.38, "r": 0.45, "w": 1, "fill": "black", "when": "alert" },
+   { "name": "right hand", "kind": "circle", "x": 0.45, "y": 0.38, "r": 0.45, "fill": "white", "when": "alert" },
+   { "name": "right hand rim", "kind": "ring", "x": 0.45, "y": 0.38, "r": 0.45, "w": 1, "fill": "black", "when": "alert" }
+  ]
+ },
+ "cyst": {
+  "scale": 1.25,
+  "throb": { "px": 1, "every": 8 },
+  "parts": [
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 2], "fill": "white" },
+   { "name": "sac", "kind": "circle", "x": 0, "y": 0, "r": 1, "fill": "black" },
+   { "name": "vein", "kind": "ring", "x": 0, "y": 0, "r": [1, -3], "w": 1, "fill": "white", "dither": 0.5 },
+   { "name": "sleepy eye", "kind": "eye", "x": 0, "y": 0, "r": 0.5, "look": "sleepy", "turn": false, "when": "!alert" },
+   { "name": "waking eye", "kind": "eye", "x": 0, "y": 0, "r": 0.55, "look": "wide", "turn": false, "when": "alert", "pulse": { "px": 1, "every": 3 } }
+  ]
+ },
+ "centeyepede": {
+  "parts": [
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 2], "fill": "white" },
+   { "name": "bead", "kind": "circle", "x": 0, "y": 0, "r": 1, "fill": "black" },
+   { "name": "eye", "kind": "eye", "x": [0, 1], "y": 0, "r": 0.45, "look": "plain" }
+  ]
+ },
+ "lens": {
+  "scale": 1.15,
+  "parts": [
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 3], "fill": "white" },
+   { "name": "rim", "kind": "ring", "x": 0, "y": 0, "r": [1, 1], "w": 3, "fill": "black" },
+   { "name": "magnified eye", "kind": "eye", "x": 0, "y": 0, "r": 0.75, "look": "greedy", "turn": false },
+   { "name": "shine", "kind": "arc", "x": 0, "y": 0, "r": [1, -3], "w": 2, "from": 300, "to": 350, "fill": "black", "turn": false },
+   { "name": "fog", "kind": "circle", "x": 0, "y": 0, "r": [1, -1], "fill": "black", "dither": 0.5, "when": "alert" }
+  ]
+ },
+ "leech": {
+  "scale": 1.15,
+  "parts": [
+   { "name": "halo", "kind": "poly", "pts": [[[1.2, 4], 0], [[0.5, 3], [0.9, 4]], [[-1.2, -4], [0.7, 4]], [[-1.2, -4], [-0.7, -4]], [[0.5, 3], [-0.9, -4]]], "fill": "white" },
+   { "name": "outline", "kind": "poly", "pts": [[[1.1, 2], 0], [[0.5, 1], [0.8, 2]], [[-1.15, -2], [0.6, 2]], [[-1.15, -2], [-0.6, -2]], [[0.5, 1], [-0.8, -2]]], "fill": "black" },
+   { "name": "body", "kind": "poly", "pts": [[1, 0], [0.5, 0.75], [-1.1, 0.55], [-1.1, -0.55], [0.5, -0.75]], "fill": "white" },
+   { "name": "ring 1", "kind": "line", "x1": -0.25, "y1": 0.65, "x2": -0.25, "y2": -0.65, "w": 2, "fill": "black" },
+   { "name": "ring 2", "kind": "line", "x1": -0.7, "y1": 0.55, "x2": -0.7, "y2": -0.55, "w": 2, "fill": "black" },
+   { "name": "sucker", "kind": "ring", "x": 0.8, "y": 0, "r": [0.22, 1], "w": 2, "fill": "black" },
+   { "name": "eye", "kind": "eye", "x": 0.25, "y": 0, "r": 0.35, "look": "greedy", "outlined": true }
+  ]
+ },
+ "galooop": {
+  "parts": [
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 2], "fill": "white" },
+   { "name": "foot halo", "kind": "circle", "x": -0.3, "y": -1.05, "r": [0.5, 2], "fill": "white" },
+   { "name": "body", "kind": "circle", "x": 0, "y": 0, "r": 1, "fill": "black" },
+   { "name": "foot", "kind": "circle", "x": -0.3, "y": -1.05, "r": 0.5, "fill": "black" },
+   { "name": "eye", "kind": "eye", "x": [0.1, 1], "y": -0.35, "r": 0.5, "look": "plain" }
+  ]
+ },
+ "galooop_ccw": {
+  "parts": [
+   { "name": "halo", "kind": "circle", "x": 0, "y": 0, "r": [1, 2], "fill": "white" },
+   { "name": "foot halo", "kind": "circle", "x": -0.3, "y": 1.05, "r": [0.5, 2], "fill": "white" },
+   { "name": "body", "kind": "circle", "x": 0, "y": 0, "r": 1, "fill": "black" },
+   { "name": "foot", "kind": "circle", "x": -0.3, "y": 1.05, "r": 0.5, "fill": "black" },
+   { "name": "eye", "kind": "eye", "x": [0.1, 1], "y": 0.35, "r": 0.5, "look": "plain" }
+  ]
+ }
+}

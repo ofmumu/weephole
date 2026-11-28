@@ -1,0 +1,15 @@
+---
+title: Devlog
+permalink: /devlog/
+---
+<h1>Devlog</h1>
+<p class="lede">News from the veins: what's new in Weep Hole as it's made.</p>
+<ul class="posts">
+{% for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <div class="small">{{ post.date | date: "%-d %B %Y" }}</div>
+    {% if post.excerpt %}<div>{{ post.excerpt | strip_html | truncatewords: 40 }}</div>{% endif %}
+  </li>
+{% endfor %}
+</ul>
