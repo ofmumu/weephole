@@ -2,10 +2,7 @@ title: Weep Hole
 description: An arcade shooter for Playdate. Crank to aim the eye, shoot what crawls down the veins.
 baseurl: /weephole
 url: https://ofmumu.github.io
-permalink: /devlog/:year/:month/:day/:title/
 defaults:
-  - scope: { path: "", type: posts }
-    values: { layout: post }
   - scope: { path: "" }
     values: { layout: default }
 exclude: [README.md]

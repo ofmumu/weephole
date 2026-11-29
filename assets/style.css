@@ -55,7 +55,7 @@ nav a {
 nav a:hover { border-color: var(--ink); }
 nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 
-main { max-width: 1040px; margin: 0 auto; padding: 0 16px 40px; }
+main { max-width: 1040px; margin: 0 auto; padding: 24px 16px 48px; }
 footer {
   max-width: 1040px; margin: 40px auto 0; padding: 24px 16px 48px;
   border-top: var(--line) solid var(--ink);
@@ -84,7 +84,7 @@ figure { margin: 0; }
 figcaption { font-size: 15px; color: var(--muted); margin-top: 8px; }
 .big-shot { max-width: 812px; margin: 32px auto 0; }
 
-.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+.shots { margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
 
 /* how it plays */
 .points { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; padding: 0; list-style: none; }
@@ -96,13 +96,13 @@ figcaption { font-size: 15px; color: var(--muted); margin-top: 8px; }
 .lede { font-size: 20px; max-width: 62ch; }
 
 /* creatures */
-.cast { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }
+.cast { margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 18px; }
 .critter {
   background: var(--card); border: var(--line) solid var(--ink); border-radius: var(--radius);
-  padding: 14px 16px 16px; display: flex; flex-direction: column;
+  padding: 14px;
 }
 .critter canvas {
-  display: block; width: 160px; height: 160px; margin: 0 auto 10px;
+  display: block; width: 160px; height: 160px; margin: 0 auto;
   image-rendering: pixelated; background: #fff; border-radius: 50%;
   border: var(--line) solid var(--ink);
 }

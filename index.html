@@ -1,62 +1,22 @@
 ---
-title: An arcade shooter for Playdate
 ---
 <section class="hero">
-  <img class="card" src="{{ '/assets/img/card.png' | relative_url }}" alt="Weep Hole: a single eye at the centre of a web of veins" width="700" height="310">
-  <p class="tagline">Something is crawling down the veins. Crank to look. Weep to fight back.</p>
-  <span class="status">In development for Playdate</span>
+  <img class="card" src="{{ '/assets/img/card.png' | relative_url }}" alt="Weep Hole" width="700" height="310">
 </section>
 
 <figure class="big-shot">
-  <img class="screen" src="{{ '/assets/img/play-pods.png' | relative_url }}" alt="The eye at the centre, aimed down a vein at an incoming creature, with drops and gifts in the veins" width="400" height="240">
-  <figcaption>The eye sits in the middle of a ring of valves. Everything else wants in.</figcaption>
+  <img class="screen" src="{{ '/assets/img/play-pods.png' | relative_url }}" alt="The eye at the centre, aimed down a vein at an incoming creature" width="400" height="240">
 </figure>
 
-<h2>How it plays</h2>
-<p class="lede">Weep Hole is an arcade shooter in the spirit of the classic tube shooters. You are an eye. Creatures crawl toward you through the veins, and the crank turns your gaze.</p>
-<ul class="points">
-  <li><b>The crank aims</b>Turn to face a valve and fire: your weeps shoot down its vein. Crank docked? The d-pad aims instead.</li>
-  <li><b>Kills spill drops</b>Face their valve as they come out to catch them. Every drop caught raises your multiplier.</li>
-  <li><b>Gifts climb a ladder</b>The same powers in the same order every wave: QUICKSHOT, PIERCE, WIDE GAZE, and more multiplier.</li>
-  <li><b>One sob a wave</b>Save it for when it counts: tears run down every vein and wash everything away.</li>
-  <li><b>The heart sets the pace</b>A slow heart is calm. A racing heart is not. Pick Easy, Medium or Hard.</li>
-  <li><b>No meters</b>No ammo, no heat, no energy. The full kit from the start; skill decides.</li>
-</ul>
-
-<h2>Screenshots</h2>
 <div class="shots">
-  <figure>
-    <img class="screen" src="{{ '/assets/img/title.png' | relative_url }}" alt="The title screen: choices placed round the eye" width="400" height="240" loading="lazy">
-    <figcaption>The title: aim at a choice, just like in play.</figcaption>
-  </figure>
-  <figure>
-    <img class="screen" src="{{ '/assets/img/play-chain.png' | relative_url }}" alt="A long vein backed up with creatures queued nose to tail, the eye turning to meet them" width="400" height="240" loading="lazy">
-    <figcaption>Plugs, Darters and Pods: veins back up when you look away.</figcaption>
-  </figure>
-  <figure>
-    <img class="screen" src="{{ '/assets/img/play-popper.png' | relative_url }}" alt="Creatures crawling down several veins toward the eye" width="400" height="240" loading="lazy">
-    <figcaption>Every vein busy at once.</figcaption>
-  </figure>
-  <figure>
-    <img class="screen" src="{{ '/assets/img/play-finale.png' | relative_url }}" alt="A Popper's blast clearing a vein, the words POP X2" width="400" height="240" loading="lazy">
-    <figcaption>Pop a Popper and it clears its whole vein.</figcaption>
-  </figure>
-  <figure>
-    <img class="screen" src="{{ '/assets/img/play-darters.png' | relative_url }}" alt="Long winding veins with creatures waiting halfway down" width="400" height="240" loading="lazy">
-    <figcaption>Every few waves, a new layout of veins.</figcaption>
-  </figure>
-  <figure>
-    <img class="screen" src="{{ '/assets/img/guide.png' | relative_url }}" alt="The Field Guide teaching the controls with a caption" width="400" height="240" loading="lazy">
-    <figcaption>The Field Guide shows each creature in a live scene.</figcaption>
-  </figure>
+  <img class="screen" src="{{ '/assets/img/title.png' | relative_url }}" alt="The title screen" width="400" height="240" loading="lazy">
+  <img class="screen" src="{{ '/assets/img/play-busy.png' | relative_url }}" alt="The eye mid-wave" width="400" height="240" loading="lazy">
+  <img class="screen" src="{{ '/assets/img/play-chain.png' | relative_url }}" alt="A vein backed up with creatures" width="400" height="240" loading="lazy">
+  <img class="screen" src="{{ '/assets/img/play-popper.png' | relative_url }}" alt="Creatures in several veins" width="400" height="240" loading="lazy">
+  <img class="screen" src="{{ '/assets/img/play-finale.png' | relative_url }}" alt="A Popper's blast clearing a vein" width="400" height="240" loading="lazy">
+  <img class="screen" src="{{ '/assets/img/play-darters.png' | relative_url }}" alt="Long winding veins" width="400" height="240" loading="lazy">
+  <img class="screen" src="{{ '/assets/img/guide.png' | relative_url }}" alt="The Field Guide" width="400" height="240" loading="lazy">
 </div>
 
-<h2>Meet the creatures</h2>
-<p>Gloops are the crowd. Everything else brings its own decision: some you deal with early, some late, some you leave alone. <a href="{{ '/creatures/' | relative_url }}">See the whole cast →</a></p>
-
-<h2>News</h2>
-{% assign latest = site.posts | first %}
-{% if latest %}
-<p><a href="{{ latest.url | relative_url }}">{{ latest.title }}</a> <span class="small">· {{ latest.date | date: "%-d %B %Y" }}</span></p>
-{% endif %}
-<p>Follow along on the <a href="{{ '/devlog/' | relative_url }}">devlog</a>.</p>
+<div class="cast" id="cast"></div>
+<script src="{{ '/assets/creatures.js' | relative_url }}" data-shapes="{{ '/assets/shapes.json' | relative_url }}"></script>

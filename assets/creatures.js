@@ -156,11 +156,7 @@
     cv.width = cv.height = N * Z;
     cv.setAttribute("role", "img");
     cv.setAttribute("aria-label", c.name);
-    const h = document.createElement("h3"); h.textContent = c.name;
-    const n = document.createElement("p"); n.className = "note"; n.textContent = c.note;
-    const t = document.createElement("p"); t.textContent = c.text;
-    const hits = document.createElement("p"); hits.className = "hits"; hits.textContent = c.hits;
-    el.append(cv, h, n, t, hits);
+    el.append(cv);
     return { el, ctx: cv.getContext("2d"), c };
   }
 
